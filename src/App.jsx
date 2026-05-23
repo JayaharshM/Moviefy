@@ -9,7 +9,11 @@ function App() {
   return (
     <div>
       <NavBar/>
+<<<<<<< HEAD
       <main className="main-content">
+=======
+      <main class="main-content">
+>>>>>>> f2e7fd9d696a543d17bebd63c58f2d9bcf12e353
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/favorites" element={<Favorites />} />

@@ -1,6 +1,10 @@
 import MovieCard from "../components/MovieCards";
 import { useState, useEffect } from "react";
+<<<<<<< HEAD
 import "../css/Home.css";
+=======
+import "../css/home.css";
+>>>>>>> f2e7fd9d696a543d17bebd63c58f2d9bcf12e353
 import { searchMovies, getPopularMovies } from "../services/api";
 
 function Home() {
